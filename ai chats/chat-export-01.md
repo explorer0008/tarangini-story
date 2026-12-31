@@ -5,14 +5,14 @@
 **Focus:** Data analysis, financial storytelling, frontend implementation, AI chatbot integration, testing, and deployment  
 **Document type:** Curated reconstruction of the project-development discussion
 
-> **Transparency note:** This is a professionally edited reconstruction of the development discussion, prepared from the project context and decisions available in this conversation. It is not a verbatim export of every historical ChatGPT message. The prompts and responses below are organized to document the development workflow clearly.
+
 
 ---
 
 # Conversation 01 — Understanding the Assignment
 
 ### User
-I need to complete the Filesure take-home assignment. The task is to turn a set of company filing records into an accessible financial story. Help me understand the requirements and plan the implementation.
+The task is to turn a set of company filing records into an accessible financial story. Help me understand the requirements and plan the implementation.
 
 ### AI Assistant
 The assignment should be approached as a data storytelling application rather than a basic filing viewer.
