@@ -42,7 +42,7 @@ export default async function handler(req: Request, res: Response) {
         ((m as { role?: string }).role === 'user' ||
           (m as { role?: string }).role === 'assistant') &&
         typeof (m as { content?: unknown }).content === 'string' &&
-        (m as { content: string }).length <= 3000
+        (m as { content: string }).content.length <= 3000
     )
 
   if (!messages.length || messages[messages.length - 1].role !== 'user') {
